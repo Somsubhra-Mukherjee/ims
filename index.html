@@ -1,0 +1,1477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="India's trusted coaching institute for CAT, CLAT, CUET, GATE and study abroad preparation. 45+ years, 70,000+ students, 100+ centers.">
+    <meta name="keywords" content="CAT coaching, CLAT preparation, CUET coaching, GATE coaching, IIM admission, law school preparation, study abroad">
+    <meta name="author" content="IMS Learning Resources">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="IMS India - India's Trusted Coaching Institute">
+    <meta property="og:description" content="45+ years of mentoring students into India's top colleges and global universities.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.imsindia.com">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "IMS Learning Resources",
+        "url": "https://www.imsindia.com",
+        "logo": "https://www.imsindia.com/logo.png",
+        "description": "India's trusted coaching institute for MBA, Law, GATE and study abroad preparation",
+        "sameAs": ["https://www.facebook.com/imsindia", "https://www.instagram.com/imsindia"],
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "Customer Service",
+            "telephone": "+91-XXXXXXXXXX"
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.8",
+            "ratingCount": "15000"
+        }
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Which course should I choose?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Choose based on your career goal - CAT for MBA, CLAT for Law, CUET for UG, GATE for engineering. Our counselors can guide you based on your profile."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Do you offer online classes?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, we offer online, classroom, blended, and self-paced learning programs to suit your schedule and learning preference."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How many centers do you have?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "We have 100+ centers across India to provide convenient access to our programs and support."
+                }
+            }
+        ]
+    }
+    </script>
+    
+    <title>IMS India - India's Trusted Coaching Institute for CAT, CLAT, CUET, GATE</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #003D7A;
+            --primary-orange: #FF6600;
+            --accent-yellow: #FFC107;
+            --white: #FFFFFF;
+            --light-gray: #F8F9FA;
+            --dark-gray: #2C3E50;
+            --text-gray: #555555;
+            --border-color: #E8E8E8;
+            --success-green: #27AE60;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text-gray);
+            background-color: var(--white);
+            line-height: 1.6;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--white);
+            border-bottom: 1px solid var(--border-color);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--primary-orange);
+        }
+
+        nav {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        nav a {
+            color: var(--text-gray);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--primary-orange);
+        }
+
+        .cta-btn {
+            background-color: var(--primary-orange);
+            color: var(--white);
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            font-size: 0.95rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .cta-btn:hover {
+            background-color: #E55A00;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255, 102, 0, 0.3);
+        }
+
+        .cta-btn-secondary {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .cta-btn-secondary:hover {
+            background-color: #002A55;
+            box-shadow: 0 4px 12px rgba(0, 61, 122, 0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, #004BA8 100%);
+            color: var(--white);
+            padding: 4rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: rgba(255, 102, 0, 0.1);
+            border-radius: 50%;
+            z-index: 0;
+        }
+
+        .hero-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            line-height: 1.3;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .trust-bar {
+            background-color: rgba(255, 255, 255, 0.15);
+            padding: 1.5rem;
+            border-radius: 12px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+            backdrop-filter: blur(10px);
+        }
+
+        .trust-item {
+            text-align: center;
+        }
+
+        .trust-item strong {
+            display: block;
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .trust-item small {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .hero-cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 2rem 0;
+        }
+
+        .hero-cta-buttons a {
+            padding: 1rem 2.5rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .hero-cta-primary {
+            background-color: var(--accent-yellow);
+            color: var(--primary-blue);
+        }
+
+        .hero-cta-primary:hover {
+            background-color: #FFB300;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 16px rgba(255, 193, 7, 0.4);
+        }
+
+        .hero-cta-secondary {
+            background-color: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .hero-cta-secondary:hover {
+            background-color: var(--white);
+            color: var(--primary-blue);
+        }
+
+        /* Lead Form */
+        .lead-form-container {
+            background-color: var(--white);
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            margin: 3rem auto 0;
+            position: relative;
+            z-index: 2;
+        }
+
+        .lead-form-container h3 {
+            color: var(--primary-blue);
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--dark-gray);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 0.875rem;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            font-size: 1rem;
+            font-family: inherit;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-orange);
+            box-shadow: 0 0 0 3px rgba(255, 102, 0, 0.1);
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 1rem;
+            background-color: var(--primary-orange);
+            color: var(--white);
+            border: none;
+            border-radius: 6px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .form-submit:hover {
+            background-color: #E55A00;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(255, 102, 0, 0.3);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 4rem 2rem;
+        }
+
+        .section-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--primary-blue);
+        }
+
+        .section-title h2 {
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .section-title p {
+            font-size: 1.1rem;
+            color: var(--text-gray);
+        }
+
+        /* Results Section */
+        .results {
+            background-color: var(--light-gray);
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .result-card {
+            background-color: var(--white);
+            padding: 2.5rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--primary-orange);
+        }
+
+        .result-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+        }
+
+        .result-card .number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--primary-orange);
+            margin-bottom: 0.5rem;
+        }
+
+        .result-card .label {
+            font-size: 1.1rem;
+            color: var(--dark-gray);
+            font-weight: 600;
+        }
+
+        .result-card .description {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+            margin-top: 0.5rem;
+        }
+
+        /* Exam Cards Section */
+        .exam-selection {
+            background-color: var(--white);
+        }
+
+        .exam-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+
+        .exam-card {
+            background-color: var(--light-gray);
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+
+        .exam-card:hover {
+            border-color: var(--primary-orange);
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(255, 102, 0, 0.2);
+        }
+
+        .exam-card .icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .exam-card h3 {
+            color: var(--primary-blue);
+            margin-bottom: 0.75rem;
+            font-size: 1.3rem;
+        }
+
+        .exam-card p {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .exam-card a {
+            display: inline-block;
+            background-color: var(--primary-orange);
+            color: var(--white);
+            padding: 0.6rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        .exam-card a:hover {
+            background-color: #E55A00;
+        }
+
+        /* Features Section */
+        .features {
+            background-color: var(--light-gray);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            background-color: var(--white);
+            padding: 2.5rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .feature-card p {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Success Stories Section */
+        .success-stories {
+            background-color: var(--white);
+        }
+
+        .stories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .story-card {
+            background: linear-gradient(135deg, var(--light-gray) 0%, var(--white) 100%);
+            padding: 2rem;
+            border-radius: 12px;
+            border-left: 4px solid var(--primary-blue);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .story-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        .story-card .student-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .student-avatar {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary-orange) 0%, var(--primary-blue) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .student-details h4 {
+            color: var(--dark-gray);
+            margin-bottom: 0.25rem;
+            font-size: 1rem;
+        }
+
+        .student-details p {
+            color: var(--primary-orange);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .story-text {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            font-style: italic;
+            margin-bottom: 1rem;
+        }
+
+        .story-rating {
+            color: var(--primary-orange);
+            font-size: 1.2rem;
+        }
+
+        /* CTA Section */
+        .final-cta {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, #004BA8 100%);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .final-cta h2 {
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+            font-weight: 700;
+        }
+
+        .cta-form {
+            max-width: 600px;
+            margin: 0 auto 3rem;
+            background-color: var(--white);
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+        }
+
+        .cta-form .form-group label {
+            color: var(--dark-gray);
+        }
+
+        .cta-button-group {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .cta-button-group button {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .counseling-btn {
+            background-color: var(--primary-orange);
+            color: var(--white);
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .counseling-btn:hover {
+            background-color: #E55A00;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(255, 102, 0, 0.3);
+        }
+
+        .whatsapp-btn {
+            background-color: #25D366;
+            color: var(--white);
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .whatsapp-btn:hover {
+            background-color: #20BA58;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(37, 211, 102, 0.3);
+        }
+
+        /* FAQ Section */
+        .faq {
+            background-color: var(--light-gray);
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background-color: var(--white);
+            margin-bottom: 1.5rem;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+        }
+
+        .faq-question {
+            background-color: var(--white);
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+            transition: all 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background-color: var(--light-gray);
+        }
+
+        .faq-question h4 {
+            color: var(--dark-gray);
+            font-size: 1.05rem;
+            flex: 1;
+        }
+
+        .faq-toggle {
+            color: var(--primary-orange);
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-left: 1rem;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+
+        .faq-answer-content {
+            padding: 0 1.5rem 1.5rem;
+            color: var(--text-gray);
+            line-height: 1.6;
+        }
+
+        /* Floating WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background-color: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+            transition: all 0.3s ease;
+            z-index: 99;
+            text-decoration: none;
+            color: var(--white);
+            font-size: 1.8rem;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 16px rgba(37, 211, 102, 0.5);
+        }
+
+        /* Mobile Sticky CTA */
+        .mobile-sticky-cta {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background-color: var(--primary-orange);
+            padding: 1rem 2rem;
+            box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+            z-index: 98;
+            text-align: center;
+        }
+
+        .mobile-sticky-cta a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 600;
+            display: block;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-container {
+                padding: 0 1rem;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .trust-bar {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+
+            .trust-item strong {
+                font-size: 1.5rem;
+            }
+
+            .hero-cta-buttons {
+                flex-direction: column;
+            }
+
+            .hero-cta-buttons a {
+                width: 100%;
+            }
+
+            .lead-form-container {
+                padding: 1.5rem;
+            }
+
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+
+            .exam-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .result-card .number {
+                font-size: 2.5rem;
+            }
+
+            .mobile-sticky-cta {
+                display: block;
+            }
+
+            section {
+                padding: 2.5rem 1rem;
+            }
+
+            .cta-button-group {
+                flex-direction: column;
+            }
+
+            .counseling-btn,
+            .whatsapp-btn {
+                min-width: 100%;
+            }
+
+            .whatsapp-float {
+                bottom: 100px;
+            }
+
+            .story-card {
+                padding: 1.5rem;
+            }
+
+            .hero::before {
+                width: 300px;
+                height: 300px;
+                top: 0;
+                right: -5%;
+            }
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .footer-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-yellow);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            padding-top: 2rem;
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        /* Animations */
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-on-scroll {
+            animation: slideInUp 0.6s ease-out forwards;
+            opacity: 0;
+        }
+
+        /* Loading & Success States */
+        .form-success {
+            display: none;
+            background-color: #D4EDDA;
+            color: #155724;
+            padding: 1rem;
+            border-radius: 6px;
+            margin-bottom: 1rem;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .form-success.show {
+            display: block;
+            animation: slideInUp 0.3s ease-out;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo">IMS<span>.</span></a>
+            <nav>
+                <a href="#programs">Programs</a>
+                <a href="#results">Results</a>
+                <a href="#why-ims">Why IMS</a>
+                <a href="#faq">FAQ</a>
+                <button class="cta-btn">Book Free Counseling</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <h1>India's Trusted Coaching Institute for CAT, CLAT, CUET, GATE & Study Abroad Preparation</h1>
+            <p>45+ Years of Mentoring Students Into India's Top Colleges, IIMs, Law Schools and Global Universities.</p>
+
+            <div class="trust-bar">
+                <div class="trust-item">
+                    <strong>45+</strong>
+                    <small>Years Experience</small>
+                </div>
+                <div class="trust-item">
+                    <strong>70,000+</strong>
+                    <small>Students/Year</small>
+                </div>
+                <div class="trust-item">
+                    <strong>100+</strong>
+                    <small>Centers</small>
+                </div>
+                <div class="trust-item">
+                    <strong>15,000+</strong>
+                    <small>Success Stories</small>
+                </div>
+            </div>
+
+            <div class="hero-cta-buttons">
+                <a href="#lead-form" class="hero-cta-primary">Book Free Career Counseling</a>
+                <a href="#programs" class="hero-cta-secondary">Find Your Program</a>
+            </div>
+
+            <div class="lead-form-container" id="lead-form">
+                <h3>Get Personalized Program Recommendations</h3>
+                <form id="leadForm" class="lead-form">
+                    <div class="form-success" id="formSuccess">Thank you! We'll contact you shortly with program recommendations.</div>
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="mobile">Mobile Number *</label>
+                        <input type="tel" id="mobile" name="mobile" required placeholder="+91 98765 43210">
+                    </div>
+                    <div class="form-group">
+                        <label for="exam">Exam Interested In *</label>
+                        <select id="exam" name="exam" required>
+                            <option value="">-- Select an Exam --</option>
+                            <option value="CAT">CAT - MBA</option>
+                            <option value="CLAT">CLAT - Law</option>
+                            <option value="CUET">CUET - Undergraduate</option>
+                            <option value="IPMAT">IPMAT - IPM</option>
+                            <option value="GATE">GATE - Engineering</option>
+                            <option value="Study Abroad">Study Abroad</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="city">City *</label>
+                        <input type="text" id="city" name="city" required placeholder="Your city">
+                    </div>
+                    <button type="submit" class="form-submit">Get Free Counseling</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results & Success Section -->
+    <section class="results" id="results">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Celebrating Excellence & Success</h2>
+                <p>Thousands of students have achieved their dreams through IMS preparation</p>
+            </div>
+
+            <div class="results-grid">
+                <div class="result-card animate-on-scroll">
+                    <div class="number">2,643</div>
+                    <div class="label">Final IIM Admits</div>
+                    <div class="description">CAT 2024 results validated by Sanket R. Shah and Associates</div>
+                </div>
+                <div class="result-card animate-on-scroll" style="animation-delay: 0.1s;">
+                    <div class="number">125</div>
+                    <div class="label">CLAT 2025 Selections</div>
+                    <div class="description">National Law Schools including NLSIU Bengaluru</div>
+                </div>
+                <div class="result-card animate-on-scroll" style="animation-delay: 0.2s;">
+                    <div class="number">150+</div>
+                    <div class="label">Top College Admissions</div>
+                    <div class="description">SRCC, LSR, Hindu, Hansraj and other premier institutions</div>
+                </div>
+                <div class="result-card animate-on-scroll" style="animation-delay: 0.3s;">
+                    <div class="number">1 in 3</div>
+                    <div class="label">99+%ile CAT Scorers</div>
+                    <div class="description">From IMS - CAT 2025 results verified</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Choose Your Exam Section -->
+    <section class="exam-selection" id="programs">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Choose Your Exam & Path</h2>
+                <p>Specialized coaching for every competitive entrance exam</p>
+            </div>
+
+            <div class="exam-grid">
+                <div class="exam-card">
+                    <div class="icon">🎯</div>
+                    <h3>CAT</h3>
+                    <p>MBA entrance with top IIM admits. Classroom, online, and mock test series.</p>
+                    <a href="#contact">Explore CAT Programs</a>
+                </div>
+                <div class="exam-card">
+                    <div class="icon">⚖️</div>
+                    <h3>CLAT</h3>
+                    <p>National Law School entrance. 125+ CLAT 2025 selections.</p>
+                    <a href="#contact">Explore CLAT Programs</a>
+                </div>
+                <div class="exam-card">
+                    <div class="icon">🎓</div>
+                    <h3>CUET</h3>
+                    <p>Undergraduate admission. 150+ admissions in top colleges.</p>
+                    <a href="#contact">Explore CUET Programs</a>
+                </div>
+                <div class="exam-card">
+                    <div class="icon">💼</div>
+                    <h3>IPMAT</h3>
+                    <p>IPM-BBA entrance. Integrated 5-year program preparation.</p>
+                    <a href="#contact">Explore IPMAT Programs</a>
+                </div>
+                <div class="exam-card">
+                    <div class="icon">🔧</div>
+                    <h3>GATE</h3>
+                    <p>Engineering & Science entrance. Top performers across all branches.</p>
+                    <a href="#contact">Explore GATE Programs</a>
+                </div>
+                <!-- <div class="exam-card">
+                    <div class="icon">🌍</div>
+                    <h3>Study Abroad</h3>
+                    <p>GRE, GMAT, IELTS preparation. Columbia, NYU, Carnegie Mellon admits.</p>
+                    <a href="#contact">Explore Study Abroad</a>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose IMS Section -->
+    <section class="features" id="why-ims">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Why Students Choose IMS</h2>
+                <p>What sets us apart from other coaching institutes</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">👨‍🏫</div>
+                    <h3>Personal Mentorship</h3>
+                    <p>One-on-one myPLAN sessions with expert mentors. Personalized guidance tailored to your strengths and weaknesses.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI-Powered Learning</h3>
+                    <p>Adaptive learning paths with SimCAT AI Insights. Personalized study plans based on your performance patterns.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>National-Level Mock Tests</h3>
+                    <p>75,000+ students. Accurate benchmarking with the closest reflection of actual competitive exams.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⭐</div>
+                    <h3>45 Years of Expertise</h3>
+                    <p>Proven methodology and curriculum designed by educators from premier colleges and institutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Success Stories Section -->
+    <section class="success-stories">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Success Stories That Inspire</h2>
+                <p>Real stories from students who achieved their dreams</p>
+            </div>
+
+            <div class="stories-grid">
+                <div class="story-card">
+                    <div class="student-info">
+                        <div class="student-avatar">VD</div>
+                        <div class="student-details">
+                            <h4>Viraj Modi</h4>
+                            <p>CAT 100%ile - IIM Ahmedabad</p>
+                        </div>
+                    </div>
+                    <div class="story-text">"The IMS Classroom program was instrumental in my success. Mentors were supportive, courseware sharpened my understanding, and SimCATs prepared me effectively. IMS's GDPI guidance was exceptional."</div>
+                    <div class="story-rating">★★★★★</div>
+                </div>
+
+                <div class="story-card">
+                    <div class="student-info">
+                        <div class="student-avatar">AK</div>
+                        <div class="student-details">
+                            <h4>Adhya Kaddi</h4>
+                            <p>CLAT 2025 - NLSIU Bengaluru</p>
+                        </div>
+                    </div>
+                    <div class="story-text">"CLAT requires right guidance. IMS provided structure, resources, and mentorship I needed. Flexible classes and myPLAN sessions gave me personal support throughout preparation."</div>
+                    <div class="story-rating">★★★★★</div>
+                </div>
+
+                <div class="story-card">
+                    <div class="student-info">
+                        <div class="student-avatar">RI</div>
+                        <div class="student-details">
+                            <h4>Ryna Irengbam</h4>
+                            <p>GRE 314 - Carnegie Mellon</p>
+                        </div>
+                    </div>
+                    <div class="story-text">"IMS helped my brother and transformed my study abroad journey. Expert guidance on SOPs and LORs secured 8/9 university admissions including Columbia, NYU and Carnegie Mellon."</div>
+                    <div class="story-rating">★★★★★</div>
+                </div>
+
+                <!-- <div class="story-card">
+                    <div class="student-info">
+                        <div class="student-avatar">SA</div>
+                        <div class="student-details">
+                            <h4>Sarayu Pai</h4>
+                            <p>2023 Final Admits - Multiple IIMs</p>
+                        </div>
+                    </div>
+                    <div class="story-text">"IMS proved to be incredibly supportive throughout my journey. The comprehensive study material, range of tests, and consistent guidance made my entrance preparation smooth and effective."</div>
+                    <div class="story-rating">★★★★★</div>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta" id="contact">
+        <div class="section-container">
+            <h2>Not Sure Which Program Is Right For You?</h2>
+            
+            <div class="cta-form">
+                <form id="counselingForm" class="counseling-form">
+                    <div class="form-success" id="ctaFormSuccess">Thank you! Our counselor will call you within 1 hour.</div>
+                    <div class="form-group">
+                        <label for="cta-name">Full Name *</label>
+                        <input type="text" id="cta-name" name="name" required placeholder="Your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="cta-phone">Phone Number *</label>
+                        <input type="tel" id="cta-phone" name="phone" required placeholder="+91 98765 43210">
+                    </div>
+                    <div class="form-group">
+                        <label for="cta-exam">Which exam are you preparing for? *</label>
+                        <select id="cta-exam" name="exam" required>
+                            <option value="">-- Select an Exam --</option>
+                            <option value="CAT">CAT - MBA</option>
+                            <option value="CLAT">CLAT - Law</option>
+                            <option value="CUET">CUET - Undergraduate</option>
+                            <option value="IPMAT">IPMAT - IPM</option>
+                            <option value="GATE">GATE - Engineering</option>
+                            <option value="GRE">GRE - Study Abroad</option>
+                            <option value="GMAT">GMAT - Study Abroad</option>
+                            <option value="IELTS">IELTS - Study Abroad</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="cta-city">City *</label>
+                        <input type="text" id="cta-city" name="city" required placeholder="Your city">
+                    </div>
+
+                    <div class="cta-button-group">
+                        <button type="submit" class="counseling-btn">Book My Free Counseling Session</button>
+                        <a href="https://wa.me/919876543210?text=Hi%20IMS%20,%20I%20want%20to%20know%20more%20about%20your%20programs" class="whatsapp-btn">WhatsApp Now</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Get answers to common queries about IMS programs</p>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item active">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h4>Which course should I choose?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Choose based on your career aspirations: CAT for MBA dreams (IIMs and top B-Schools), CLAT for Law School, CUET for undergraduate college admission, IPMAT for IPM program, GATE for engineering & science, and GRE/GMAT for international education. Our expert counselors can guide you based on your specific profile and goals. Book a free session to get personalized recommendations.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h4>Do you offer online classes?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes, we offer multiple learning formats: Online Live Programs with expert instructors, Classroom Programs at 100+ centers, Blended Programs combining online and offline support, Self-Paced Learning Programs for flexibility, and 1-on-1 Personalized Mentoring. Choose what suits your schedule and learning style best.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h4>How many centers do you have?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            IMS has 100+ centers across India, making quality education accessible in major cities and towns. With this extensive network, you can access classroom programs, meet mentors in person, and prepare in a structured environment alongside thousands of peers.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h4>What are the program fees?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Program fees vary based on the exam, duration, and format (classroom, online, self-paced). Fees typically range from ₹7,450 for test series to ₹39,950+ for comprehensive live programs. We also offer up to 30% discounts on select programs. Contact our counselors for specific pricing and scholarship options.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h4>How are mock tests conducted?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Our SimCAT mock tests are online, computer-based tests that simulate the actual exam environment. You get detailed performance analysis, AI-powered insights, sectional breakdowns, and comparison with 75,000+ students who take the test. Weekly and monthly mocks help you track progress and identify areas for improvement.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h4>Can I get a free diagnostic test?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes! We offer free diagnostic tests for several exams including a Free IPM-BBA Diagnostic Test (120 minutes). Get overall and sectional scores, identify your strengths and weaknesses, and receive detailed video solutions for every question. Use this to understand your current level and get personalized program recommendations.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-links">
+                <a href="#programs">Programs</a>
+                <a href="#results">Results</a>
+                <a href="#why-ims">About IMS</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 IMS Learning Resources Pvt. Limited. All rights reserved.</p>
+                <p style="margin-top: 0.5rem; opacity: 0.8;">45+ Years of Guiding Students to Success | 70,000+ Students | 100+ Centers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919876543210?text=Hi%20IMS%20,%20I%20want%20to%20know%20more%20about%20your%20programs" class="whatsapp-float" title="Chat on WhatsApp">
+        💬
+    </a>
+
+    <!-- Mobile Sticky CTA -->
+    <div class="mobile-sticky-cta">
+        <a href="#lead-form">Book Free Counseling</a>
+    </div>
+
+    <script>
+        // Form Submission Handler
+        document.getElementById('leadForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const mobile = document.getElementById('mobile').value;
+            const exam = document.getElementById('exam').value;
+            const city = document.getElementById('city').value;
+            
+            // Show success message
+            const successMsg = document.getElementById('formSuccess');
+            successMsg.classList.add('show');
+            
+            // Reset form
+            this.reset();
+            
+            // Hide success message after 5 seconds
+            setTimeout(() => {
+                successMsg.classList.remove('show');
+            }, 5000);
+            
+            // Log data (in production, send to backend)
+            console.log('Lead Form Submitted:', { name, mobile, exam, city });
+        });
+
+        document.getElementById('counselingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('cta-name').value;
+            const phone = document.getElementById('cta-phone').value;
+            const exam = document.getElementById('cta-exam').value;
+            const city = document.getElementById('cta-city').value;
+            
+            // Show success message
+            const successMsg = document.getElementById('ctaFormSuccess');
+            successMsg.classList.add('show');
+            
+            // Reset form
+            this.reset();
+            
+            // Hide success message after 5 seconds
+            setTimeout(() => {
+                successMsg.classList.remove('show');
+            }, 5000);
+            
+            // Log data
+            console.log('Counseling Form Submitted:', { name, phone, exam, city });
+        });
+
+        // FAQ Toggle Functionality
+        function toggleFAQ(element) {
+            const faqItem = element.parentElement;
+            const isActive = faqItem.classList.contains('active');
+            
+            // Close all open FAQs
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+            
+            // Open clicked FAQ if it was not active
+            if (!isActive) {
+                faqItem.classList.add('active');
+            }
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && document.querySelector(href)) {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Mobile header behavior
+        let lastScrollTop = 0;
+        window.addEventListener('scroll', function() {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (scrollTop > 100 && scrollTop > lastScrollTop) {
+                // Scrolling down
+                document.querySelector('header').style.boxShadow = '0 2px 8px rgba(0, 0, 0, 0.1)';
+            } else {
+                // Scrolling up
+                document.querySelector('header').style.boxShadow = '0 2px 4px rgba(0, 0, 0, 0.05)';
+            }
+            lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+        });
+
+        // WhatsApp link placeholder - replace with actual number
+        // Current: +919876543210 - Update with real IMS WhatsApp number
+    </script>
+
+</body>
+</html>
